@@ -41,8 +41,8 @@ const Navbar = () => {
         <div className="navbar-end">
           <a href="/" className="navbar-item is-tab">Home</a>
           <a href="/about" className="navbar-item is-tab">About</a>
-          <a href="/blog" className="navbar-item is-tab">Blog</a>
-          <a href="/art" className="navbar-item is-tab">Art</a>
+          <a href="https://corner.ambirapradhan.com.np/" className="navbar-item is-tab">Corner</a>
+          {/* <a href="/art" className="navbar-item is-tab">Art</a> */}
           <a href="/portfolio" className="navbar-item is-tab">Portfolio</a>
           <a href="/contact" className="navbar-item is-tab">Contact</a>
         </div>
